@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <title>My Links</title>
+  <link rel="stylesheet" href="popup.css" />
+</head>
+<body>
+  <header>
+    <div class="avatar">G</div>
+    <div class="who">
+      <h1>Guna Teja</h1>
+      <a href="https://gunateja.me" target="_blank" class="site">gunateja.me</a>
+    </div>
+    <button id="addBtn" class="icon-btn" title="Add link">+</button>
+  </header>
+
+  <input id="search" type="search" placeholder="Search links..." />
+
+  <div id="list"></div>
+
+  <form id="editor" class="hidden">
+    <h2 id="editorTitle">Add link</h2>
+    <input id="fName" placeholder="Name (e.g. GitHub)" required />
+    <input id="fUrl" placeholder="https://..." required />
+    <div class="row">
+      <button type="button" id="cancelBtn" class="ghost">Cancel</button>
+      <button type="submit" class="primary">Save</button>
+    </div>
+  </form>
+
+  <footer>
+    <button id="copyAll" class="ghost">Copy all</button>
+    <button id="exportBtn" class="ghost">Export</button>
+    <button id="importBtn" class="ghost">Import</button>
+    <input type="file" id="importFile" accept=".json" hidden />
+  </footer>
+
+  <div id="toast">Copied!</div>
+  <script src="popup.js"></script>
+</body>
+</html>
