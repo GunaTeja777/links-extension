@@ -1,4 +1,4 @@
-# Guna Teja Links (Chrome/Edge/Brave extension)
+# Links (Chrome/Edge/Brave extension)
 
 ## Install
 1. Open chrome://extensions
