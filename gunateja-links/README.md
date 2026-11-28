@@ -1,6 +1,6 @@
-# Guna Teja Links
+# My Links
 
-A lightweight Chromium browser extension for keeping Guna Teja's important website, social, and professional links in one convenient popup.
+A lightweight Chromium browser extension for keeping your important website, social, and professional links in one convenient popup.
 
 ## Features
 
@@ -36,7 +36,7 @@ The extension can be installed manually in Chrome, Microsoft Edge, Brave, and ot
 3. Enable **Developer mode**.
 4. Select **Load unpacked**.
 5. Choose the `gunateja-links` folder.
-6. Pin **Guna Teja Links** to the toolbar from the browser's Extensions menu.
+6. Pin **My Links** to the toolbar from the browser's Extensions menu.
 
 After installation, click the extension icon to open the popup.
 
@@ -101,7 +101,7 @@ gunateja-links/
 └── icons/
 ```
 
-After changing source files, open the browser's extensions page and click **Reload** for **Guna Teja Links**.
+After changing source files, open the browser's extensions page and click **Reload** for **My Links**.
 
 ## Troubleshooting
 
