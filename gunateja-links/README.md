@@ -17,7 +17,6 @@ A lightweight Chromium browser extension for keeping your important website, soc
 
 The extension includes these starter entries:
 
-- Website: `https://gunateja.me`
 - GitHub
 - LinkedIn
 - Instagram
@@ -74,9 +73,9 @@ Example exported entry:
 ```json
 [
   {
-    "id": "website",
-    "name": "Website",
-    "url": "https://gunateja.me"
+    "id": "github",
+    "name": "GitHub",
+    "url": "https://github.com/"
   }
 ]
 ```

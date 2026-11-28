@@ -1,5 +1,4 @@
 const DEFAULTS = [
-  { id: "website",   name: "Website",   url: "https://gunateja.me" },
   { id: "github",    name: "GitHub",    url: "https://github.com/" },
   { id: "linkedin",  name: "LinkedIn",  url: "https://www.linkedin.com/in/" },
   { id: "instagram", name: "Instagram", url: "https://www.instagram.com/" },
@@ -13,8 +12,11 @@ let links = [], editingId = null;
 const store = chrome.storage.sync;
 async function load() {
   const d = await store.get("links");
-  links = d.links || DEFAULTS;
-  if (!d.links) await save();
+  const savedLinks = d.links || DEFAULTS;
+  links = savedLinks.filter(l =>
+    l.id !== "website" && l.url !== "https://gunateja.me"
+  );
+  if (!d.links || links.length !== savedLinks.length) await save();
   render();
 }
 const save = () => store.set({ links });

@@ -2,7 +2,7 @@
   "manifest_version": 3,
   "name": "My Links",
   "version": "1.0.0",
-  "description": "All my social links (Instagram, X, GitHub, LinkedIn, gunateja.me) in one click. Copy or open instantly.",
+  "description": "All my social links (Instagram, X, GitHub, and LinkedIn) in one click. Copy or open instantly.",
   "action": {
     "default_popup": "popup.html",
     "default_title": "My Links",
